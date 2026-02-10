@@ -13,7 +13,7 @@
         <dependency>
             <groupId>org.neo4j</groupId>
             <artifactId>neo4j</artifactId>
-            <version>3.5.18</version>
+            <version>5.26.21</version>
         </dependency>
 
         <!-- 驱动开发，连接server的包 -->
